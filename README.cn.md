@@ -48,7 +48,7 @@ x install aliyun-cli
 
 ## 流行度
 
-- **Star**: 1,149 · **Fork**: 239 · **开放 issue**: 291 · **贡献者**: 58
+- **Star**: 1,150 · **Fork**: 239 · **开放 issue**: 291 · **贡献者**: 58
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install aliyun-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 6 | 0 | 0 | 2 | 6 |
-| last60d | 2026-10-02 | 3 | 30 | 2 | 0 | 2 | 38 |
-| 90d | 2026-09-02 | 5 | 53 | 3 | 2 | 3 | 44 |
-| last180d | 2026-06-04 | 20 | 109 | 5 | 6 | 8 | 96 |
-| 360d | 2025-12-06 | 54 | 151 | 5 | 14 | 11 | 173 |
-| last720d | 2024-12-11 | 100 | 209 | 12 | 27 | 21 | 322 |
+| 30d | 2026-11-02 | 2 | 5 | 0 | 0 | 2 | 6 |
+| last60d | 2026-10-03 | 3 | 30 | 2 | 0 | 2 | 38 |
+| 90d | 2026-09-03 | 5 | 53 | 3 | 2 | 3 | 44 |
+| last180d | 2026-06-05 | 19 | 106 | 5 | 5 | 8 | 96 |
+| 360d | 2025-12-07 | 54 | 151 | 5 | 14 | 11 | 173 |
+| last720d | 2024-12-12 | 100 | 209 | 12 | 27 | 21 | 322 |
 
 ## Release 资产
 
@@ -113,6 +113,17 @@ x install aliyun-cli
 | [aliyun-cli-windows-3.5.4-amd64.zip.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.5.4/aliyun-cli-windows-3.5.4-amd64.zip.provenance.json.minisig) | 212 B | `native/win/x64` |
 | [SHASUMS256.txt](https://github.com/aliyun/aliyun-cli/releases/download/v3.5.4/SHASUMS256.txt) | 690 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/aliyun-cli) 上共有 **19** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `3.5.3` | ⚠️ outdated |
+| Homebrew | `3.5.4` | ✅ latest |
+| Nix unstable | `3.5.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.5.3` | ⚠️ outdated |
+
 ## 改进这些数据
 
 aliyun-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `aliyun-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -122,4 +133,4 @@ aliyun-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T15:56:11Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:39:01Z._
