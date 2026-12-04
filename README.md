@@ -14,13 +14,13 @@ x install aliyun-cli
 
 ## Code insight
 
-Total: **329,275** lines of code across **1023** files in the top 5 languages.
+Total: **340,637** lines of code across **1118** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 245,524 | 13,627 | 29,916 | 986 |
+| Go | 256,878 | 14,334 | 31,043 | 1080 |
 | Json | 82,491 | 0 | 0 | 10 |
-| Sh | 957 | 79 | 223 | 19 |
+| Sh | 965 | 82 | 225 | 20 |
 | Makefile | 103 | 7 | 30 | 1 |
 | Bash | 92 | 17 | 18 | 7 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.5.4` (2026-11-19)
-- **Last commit**: 2026-11-19
+- **Last commit**: 2026-12-03
 - **Assets in release**: 43
 
 ## Popularity
 
-- **Stars**: 1,150 · **Forks**: 239 · **Open issues**: 291 · **Contributors**: 58
+- **Stars**: 1,153 · **Forks**: 240 · **Open issues**: 291 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 365 · **Merged PRs**: 625 · **Open PRs**: 16 · **Closed issues**: 258 · **Open issues**: 33 · **Commits**: 1292
+- **Releases**: 365 · **Merged PRs**: 626 · **Open PRs**: 16 · **Closed issues**: 258 · **Open issues**: 33 · **Commits**: 1293
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 5 | 0 | 0 | 2 | 6 |
-| last60d | 2026-10-03 | 3 | 30 | 2 | 0 | 2 | 38 |
-| 90d | 2026-09-03 | 5 | 53 | 3 | 2 | 3 | 44 |
-| last180d | 2026-06-05 | 19 | 106 | 5 | 5 | 8 | 96 |
-| 360d | 2025-12-07 | 54 | 151 | 5 | 14 | 11 | 173 |
-| last720d | 2024-12-12 | 100 | 209 | 12 | 27 | 21 | 322 |
+| 30d | 2026-11-04 | 2 | 5 | 0 | 0 | 2 | 7 |
+| last60d | 2026-10-05 | 3 | 31 | 2 | 0 | 2 | 39 |
+| 90d | 2026-09-05 | 5 | 53 | 3 | 2 | 3 | 45 |
+| last180d | 2026-06-07 | 18 | 107 | 5 | 5 | 8 | 97 |
+| 360d | 2025-12-09 | 54 | 152 | 5 | 14 | 11 | 174 |
+| last720d | 2024-12-14 | 100 | 210 | 12 | 27 | 21 | 321 |
 
 ## Release assets
 
@@ -113,17 +113,6 @@ Lowest-scoring checks:
 | [aliyun-cli-windows-3.5.4-amd64.zip.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.5.4/aliyun-cli-windows-3.5.4-amd64.zip.provenance.json.minisig) | 212 B | `native/win/x64` |
 | [SHASUMS256.txt](https://github.com/aliyun/aliyun-cli/releases/download/v3.5.4/SHASUMS256.txt) | 690 B | `other` |
 
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/aliyun-cli). **4** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `3.5.3` | ⚠️ outdated |
-| Homebrew | `3.5.4` | ✅ latest |
-| Nix unstable | `3.5.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.5.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for aliyun-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `aliyun-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -133,4 +122,4 @@ Install metadata for aliyun-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:39:00Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:50:03Z._

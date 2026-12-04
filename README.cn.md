@@ -14,13 +14,13 @@ x install aliyun-cli
 
 ## 代码洞察
 
-合计: **329,275** 行代码（覆盖前 5 种语言、共 **1023** 个文件）。
+合计: **340,637** 行代码（覆盖前 5 种语言、共 **1118** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 245,524 | 13,627 | 29,916 | 986 |
+| Go | 256,878 | 14,334 | 31,043 | 1080 |
 | Json | 82,491 | 0 | 0 | 10 |
-| Sh | 957 | 79 | 223 | 19 |
+| Sh | 965 | 82 | 225 | 20 |
 | Makefile | 103 | 7 | 30 | 1 |
 | Bash | 92 | 17 | 18 | 7 |
 
@@ -43,27 +43,27 @@ x install aliyun-cli
 ## 发布
 
 - **最新版本**: `v3.5.4` (2026-11-19)
-- **最近提交**: 2026-11-19
+- **最近提交**: 2026-12-03
 - **Release 含资产**: 43 个
 
 ## 流行度
 
-- **Star**: 1,150 · **Fork**: 239 · **开放 issue**: 291 · **贡献者**: 58
+- **Star**: 1,153 · **Fork**: 240 · **开放 issue**: 291 · **贡献者**: 58
 
 ## 累计统计
 
-- **发布数**: 365 · **已合并 PR**: 625 · **开放 PR**: 16 · **已关闭 issue**: 258 · **开放 issue**: 33 · **提交数**: 1292
+- **发布数**: 365 · **已合并 PR**: 626 · **开放 PR**: 16 · **已关闭 issue**: 258 · **开放 issue**: 33 · **提交数**: 1293
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 5 | 0 | 0 | 2 | 6 |
-| last60d | 2026-10-03 | 3 | 30 | 2 | 0 | 2 | 38 |
-| 90d | 2026-09-03 | 5 | 53 | 3 | 2 | 3 | 44 |
-| last180d | 2026-06-05 | 19 | 106 | 5 | 5 | 8 | 96 |
-| 360d | 2025-12-07 | 54 | 151 | 5 | 14 | 11 | 173 |
-| last720d | 2024-12-12 | 100 | 209 | 12 | 27 | 21 | 322 |
+| 30d | 2026-11-04 | 2 | 5 | 0 | 0 | 2 | 7 |
+| last60d | 2026-10-05 | 3 | 31 | 2 | 0 | 2 | 39 |
+| 90d | 2026-09-05 | 5 | 53 | 3 | 2 | 3 | 45 |
+| last180d | 2026-06-07 | 18 | 107 | 5 | 5 | 8 | 97 |
+| 360d | 2025-12-09 | 54 | 152 | 5 | 14 | 11 | 174 |
+| last720d | 2024-12-14 | 100 | 210 | 12 | 27 | 21 | 321 |
 
 ## Release 资产
 
@@ -113,17 +113,6 @@ x install aliyun-cli
 | [aliyun-cli-windows-3.5.4-amd64.zip.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.5.4/aliyun-cli-windows-3.5.4-amd64.zip.provenance.json.minisig) | 212 B | `native/win/x64` |
 | [SHASUMS256.txt](https://github.com/aliyun/aliyun-cli/releases/download/v3.5.4/SHASUMS256.txt) | 690 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/aliyun-cli) 上共有 **19** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `3.5.3` | ⚠️ outdated |
-| Homebrew | `3.5.4` | ✅ latest |
-| Nix unstable | `3.5.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.5.3` | ⚠️ outdated |
-
 ## 改进这些数据
 
 aliyun-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `aliyun-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -133,4 +122,4 @@ aliyun-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T22:39:01Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:50:05Z._
