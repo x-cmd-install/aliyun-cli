@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 174035027,
       "digest": "sha256:aa85824df74b8869e1433173f6499a020a0f3ed1b898e88d1ba59c02bce08a83",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-04T15:51:14Z",
       "updated_at": "2026-12-04T15:51:23Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-3.6.0.pkg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 191,
       "digest": "sha256:3bd351df74cbd077068f02308c771dc67a8eb63512d438dd5d265d50435f1689",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-04T15:51:28Z",
       "updated_at": "2026-12-04T15:51:28Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-3.6.0.pkg.cdx.json.minisig"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 182,
       "digest": "sha256:848a9490a940ac5c62f10c23e9724d3afa81788e3493f6324d300f8f3f81de4f",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-04T15:51:24Z",
       "updated_at": "2026-12-04T15:51:24Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-3.6.0.pkg.minisig"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 86194841,
       "digest": "sha256:a41a5e9ddc221d0d8a0a8d0bda5cd6252e77ca56875755f4e9db612635bd823e",
-      "download_count": 122,
+      "download_count": 278,
       "created_at": "2026-12-04T15:48:01Z",
       "updated_at": "2026-12-04T15:48:05Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-linux-3.6.0-amd64.tgz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 194,
       "digest": "sha256:a7366206bb31440c399348becbe7316cb805f1dfff0cbe13f39df90c1afc6709",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-04T15:48:06Z",
       "updated_at": "2026-12-04T15:48:07Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-linux-3.6.0-amd64.tgz.minisig"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 603,
       "digest": "sha256:c74bdc96954b53e19ca339a8c81b8689796f5d28f895dd4045692b1ddd5f03c8",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-04T15:48:11Z",
       "updated_at": "2026-12-04T15:48:11Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-linux-3.6.0-amd64.tgz.provenance.json"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 84725406,
       "digest": "sha256:b99bb9a0ed0443eb476e813da6314359a8f2d0fff6ca2f0344e473ddfef1479c",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-04T15:48:46Z",
       "updated_at": "2026-12-04T15:48:50Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-linux-3.6.0-arm64.tgz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 194,
       "digest": "sha256:d0e11662650f0b4a0d95faf24076662277cae4e1cb6ec4e641ae89fa31393fb5",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-04T15:48:51Z",
       "updated_at": "2026-12-04T15:48:51Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-linux-3.6.0-arm64.tgz.minisig"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 87699267,
       "digest": "sha256:80eb199e843e7fd58a96c8742676388ff31967a4a9f12b7433ae38ee1bb5bdee",
-      "download_count": 7,
+      "download_count": 13,
       "created_at": "2026-12-04T15:48:58Z",
       "updated_at": "2026-12-04T15:49:03Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-macosx-3.6.0-amd64.tgz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 86307471,
       "digest": "sha256:9317fd1b366696f6d6bfb7dcc3ad8edc92f29d92b53e478c4e5f834f80fd1d2c",
-      "download_count": 33,
+      "download_count": 68,
       "created_at": "2026-12-04T15:49:23Z",
       "updated_at": "2026-12-04T15:49:26Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-macosx-3.6.0-arm64.tgz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 174008171,
       "digest": "sha256:fdea73b7967ed17c848587710ffdda64f41bc8de76540f5f7d8129308d4bbdf0",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-04T15:49:45Z",
       "updated_at": "2026-12-04T15:49:51Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-macosx-3.6.0-universal.tgz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 87495052,
       "digest": "sha256:6cbfbc334411a0deaadbbc95d38c526e94fc695631da1dd0063a902617c66839",
-      "download_count": 107,
+      "download_count": 252,
       "created_at": "2026-12-04T15:49:46Z",
       "updated_at": "2026-12-04T15:49:52Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/aliyun-cli-windows-3.6.0-amd64.zip"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 690,
       "digest": "sha256:c49a257fe3d69e98748fe928d138d0d33a0f5462a7ff3e6f94b08f460c729bc9",
-      "download_count": 59,
+      "download_count": 133,
       "created_at": "2026-12-04T15:52:58Z",
       "updated_at": "2026-12-04T15:52:58Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.6.0/SHASUMS256.txt"
