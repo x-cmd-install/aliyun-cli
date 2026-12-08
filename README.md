@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,153 · **Forks**: 240 · **Open issues**: 291 · **Contributors**: 58
+- **Stars**: 1,155 · **Forks**: 240 · **Open issues**: 291 · **Contributors**: 58
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 5 | 0 | 0 | 2 | 6 |
-| last60d | 2026-10-07 | 4 | 32 | 2 | 0 | 2 | 38 |
-| 90d | 2026-09-07 | 6 | 52 | 3 | 2 | 3 | 43 |
-| last180d | 2026-06-09 | 19 | 108 | 5 | 5 | 8 | 92 |
-| 360d | 2025-12-11 | 55 | 150 | 5 | 14 | 11 | 172 |
-| last720d | 2024-12-16 | 100 | 211 | 12 | 27 | 21 | 322 |
+| 30d | 2026-11-08 | 2 | 5 | 0 | 0 | 1 | 6 |
+| last60d | 2026-10-09 | 4 | 31 | 2 | 0 | 2 | 38 |
+| 90d | 2026-09-09 | 5 | 48 | 3 | 2 | 3 | 43 |
+| last180d | 2026-06-11 | 18 | 107 | 5 | 5 | 8 | 92 |
+| 360d | 2025-12-13 | 53 | 150 | 5 | 14 | 11 | 172 |
+| last720d | 2024-12-18 | 100 | 211 | 12 | 27 | 21 | 322 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for aliyun-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:18:15Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:07:00Z._
