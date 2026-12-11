@@ -42,87 +42,76 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.6.2` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Latest**: `v3.6.3` (2026-12-11)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 43
 
 ## Popularity
 
-- **Stars**: 1,157 · **Forks**: 241 · **Open issues**: 291 · **Contributors**: 58
+- **Stars**: 1,158 · **Forks**: 241 · **Open issues**: 291 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 368 · **Merged PRs**: 630 · **Open PRs**: 16 · **Closed issues**: 259 · **Open issues**: 32 · **Commits**: 1297
+- **Releases**: 369 · **Merged PRs**: 630 · **Open PRs**: 16 · **Closed issues**: 259 · **Open issues**: 32 · **Commits**: 1298
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 4 | 8 | 0 | 1 | 0 | 9 |
-| last60d | 2026-10-11 | 6 | 34 | 2 | 1 | 1 | 41 |
-| 90d | 2026-09-11 | 7 | 49 | 3 | 1 | 2 | 46 |
-| last180d | 2026-06-13 | 20 | 109 | 5 | 6 | 6 | 95 |
-| 360d | 2025-12-15 | 55 | 153 | 5 | 15 | 10 | 175 |
-| last720d | 2024-12-20 | 100 | 213 | 12 | 28 | 20 | 324 |
+| 30d | 2026-11-11 | 5 | 8 | 0 | 1 | 0 | 10 |
+| last60d | 2026-10-12 | 7 | 32 | 2 | 1 | 1 | 42 |
+| 90d | 2026-09-12 | 8 | 49 | 3 | 1 | 2 | 47 |
+| last180d | 2026-06-14 | 21 | 109 | 5 | 6 | 6 | 96 |
+| 360d | 2025-12-16 | 56 | 153 | 5 | 14 | 10 | 176 |
+| last720d | 2024-12-21 | 100 | 212 | 12 | 28 | 20 | 324 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [aliyun-cli-3.6.2.pkg](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-3.6.2.pkg) | 168.2 MiB | `other` |
-| [aliyun-cli-3.6.2.pkg.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-3.6.2.pkg.cdx.json) | 9.0 KiB | `other` |
-| [aliyun-cli-3.6.2.pkg.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-3.6.2.pkg.cdx.json.minisig) | 191 B | `other` |
-| [aliyun-cli-3.6.2.pkg.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-3.6.2.pkg.minisig) | 182 B | `other` |
-| [aliyun-cli-3.6.2.pkg.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-3.6.2.pkg.provenance.json) | 579 B | `other` |
-| [aliyun-cli-3.6.2.pkg.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-3.6.2.pkg.provenance.json.minisig) | 198 B | `other` |
-| [aliyun-cli-linux-3.6.2-amd64.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-amd64.tgz) | 83.3 MiB | `native/linux/x64` |
-| [aliyun-cli-linux-3.6.2-amd64.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-amd64.tgz.cdx.json) | 9.0 KiB | `native/linux/x64` |
-| [aliyun-cli-linux-3.6.2-amd64.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-amd64.tgz.cdx.json.minisig) | 203 B | `native/linux/x64` |
-| [aliyun-cli-linux-3.6.2-amd64.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-amd64.tgz.minisig) | 194 B | `native/linux/x64` |
-| [aliyun-cli-linux-3.6.2-amd64.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-amd64.tgz.provenance.json) | 603 B | `native/linux/x64` |
-| [aliyun-cli-linux-3.6.2-amd64.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-amd64.tgz.provenance.json.minisig) | 210 B | `native/linux/x64` |
-| [aliyun-cli-linux-3.6.2-arm64.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-arm64.tgz) | 81.9 MiB | `native/linux/arm64` |
-| [aliyun-cli-linux-3.6.2-arm64.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-arm64.tgz.cdx.json) | 9.0 KiB | `native/linux/arm64` |
-| [aliyun-cli-linux-3.6.2-arm64.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-arm64.tgz.cdx.json.minisig) | 203 B | `native/linux/arm64` |
-| [aliyun-cli-linux-3.6.2-arm64.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-arm64.tgz.minisig) | 194 B | `native/linux/arm64` |
-| [aliyun-cli-linux-3.6.2-arm64.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-arm64.tgz.provenance.json) | 603 B | `native/linux/arm64` |
-| [aliyun-cli-linux-3.6.2-arm64.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-linux-3.6.2-arm64.tgz.provenance.json.minisig) | 210 B | `native/linux/arm64` |
-| [aliyun-cli-macosx-3.6.2-amd64.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-amd64.tgz) | 84.7 MiB | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-amd64.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-amd64.tgz.cdx.json) | 9.0 KiB | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-amd64.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-amd64.tgz.cdx.json.minisig) | 204 B | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-amd64.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-amd64.tgz.minisig) | 195 B | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-amd64.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-amd64.tgz.provenance.json) | 605 B | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-amd64.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-amd64.tgz.provenance.json.minisig) | 211 B | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-arm64.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-arm64.tgz) | 83.4 MiB | `native/darwin/arm64` |
-| [aliyun-cli-macosx-3.6.2-arm64.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-arm64.tgz.cdx.json) | 9.0 KiB | `native/darwin/arm64` |
-| [aliyun-cli-macosx-3.6.2-arm64.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-arm64.tgz.cdx.json.minisig) | 204 B | `native/darwin/arm64` |
-| [aliyun-cli-macosx-3.6.2-arm64.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-arm64.tgz.minisig) | 195 B | `native/darwin/arm64` |
-| [aliyun-cli-macosx-3.6.2-arm64.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-arm64.tgz.provenance.json) | 605 B | `native/darwin/arm64` |
-| [aliyun-cli-macosx-3.6.2-arm64.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-arm64.tgz.provenance.json.minisig) | 211 B | `native/darwin/arm64` |
-| [aliyun-cli-macosx-3.6.2-universal.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-universal.tgz) | 168.2 MiB | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-universal.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-universal.tgz.cdx.json) | 9.0 KiB | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-universal.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-universal.tgz.cdx.json.minisig) | 208 B | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-universal.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-universal.tgz.minisig) | 199 B | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-universal.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-universal.tgz.provenance.json) | 613 B | `native/darwin/x64` |
-| [aliyun-cli-macosx-3.6.2-universal.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-macosx-3.6.2-universal.tgz.provenance.json.minisig) | 215 B | `native/darwin/x64` |
-| [aliyun-cli-windows-3.6.2-amd64.zip](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-windows-3.6.2-amd64.zip) | 84.4 MiB | `native/win/x64` |
-| [aliyun-cli-windows-3.6.2-amd64.zip.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-windows-3.6.2-amd64.zip.cdx.json) | 9.0 KiB | `native/win/x64` |
-| [aliyun-cli-windows-3.6.2-amd64.zip.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-windows-3.6.2-amd64.zip.cdx.json.minisig) | 205 B | `native/win/x64` |
-| [aliyun-cli-windows-3.6.2-amd64.zip.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-windows-3.6.2-amd64.zip.minisig) | 196 B | `native/win/x64` |
-| [aliyun-cli-windows-3.6.2-amd64.zip.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-windows-3.6.2-amd64.zip.provenance.json) | 607 B | `native/win/x64` |
-| [aliyun-cli-windows-3.6.2-amd64.zip.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/aliyun-cli-windows-3.6.2-amd64.zip.provenance.json.minisig) | 212 B | `native/win/x64` |
-| [SHASUMS256.txt](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.2/SHASUMS256.txt) | 690 B | `other` |
-
-## Distribution status
-
-Reported by **20** distros on [repology.org](https://repology.org/project/aliyun-cli). **2** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `3.5.3` | ⚠️ outdated |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `3.5.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.5.4` | ⚠️ outdated |
+| [aliyun-cli-3.6.3.pkg](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-3.6.3.pkg) | 168.6 MiB | `other` |
+| [aliyun-cli-3.6.3.pkg.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-3.6.3.pkg.cdx.json) | 9.0 KiB | `other` |
+| [aliyun-cli-3.6.3.pkg.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-3.6.3.pkg.cdx.json.minisig) | 191 B | `other` |
+| [aliyun-cli-3.6.3.pkg.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-3.6.3.pkg.minisig) | 182 B | `other` |
+| [aliyun-cli-3.6.3.pkg.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-3.6.3.pkg.provenance.json) | 579 B | `other` |
+| [aliyun-cli-3.6.3.pkg.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-3.6.3.pkg.provenance.json.minisig) | 198 B | `other` |
+| [aliyun-cli-linux-3.6.3-amd64.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-amd64.tgz) | 83.5 MiB | `native/linux/x64` |
+| [aliyun-cli-linux-3.6.3-amd64.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-amd64.tgz.cdx.json) | 9.0 KiB | `native/linux/x64` |
+| [aliyun-cli-linux-3.6.3-amd64.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-amd64.tgz.cdx.json.minisig) | 203 B | `native/linux/x64` |
+| [aliyun-cli-linux-3.6.3-amd64.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-amd64.tgz.minisig) | 194 B | `native/linux/x64` |
+| [aliyun-cli-linux-3.6.3-amd64.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-amd64.tgz.provenance.json) | 603 B | `native/linux/x64` |
+| [aliyun-cli-linux-3.6.3-amd64.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-amd64.tgz.provenance.json.minisig) | 210 B | `native/linux/x64` |
+| [aliyun-cli-linux-3.6.3-arm64.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-arm64.tgz) | 82.1 MiB | `native/linux/arm64` |
+| [aliyun-cli-linux-3.6.3-arm64.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-arm64.tgz.cdx.json) | 9.0 KiB | `native/linux/arm64` |
+| [aliyun-cli-linux-3.6.3-arm64.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-arm64.tgz.cdx.json.minisig) | 203 B | `native/linux/arm64` |
+| [aliyun-cli-linux-3.6.3-arm64.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-arm64.tgz.minisig) | 194 B | `native/linux/arm64` |
+| [aliyun-cli-linux-3.6.3-arm64.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-arm64.tgz.provenance.json) | 603 B | `native/linux/arm64` |
+| [aliyun-cli-linux-3.6.3-arm64.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-linux-3.6.3-arm64.tgz.provenance.json.minisig) | 210 B | `native/linux/arm64` |
+| [aliyun-cli-macosx-3.6.3-amd64.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-amd64.tgz) | 85.0 MiB | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-amd64.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-amd64.tgz.cdx.json) | 9.0 KiB | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-amd64.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-amd64.tgz.cdx.json.minisig) | 204 B | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-amd64.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-amd64.tgz.minisig) | 195 B | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-amd64.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-amd64.tgz.provenance.json) | 605 B | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-amd64.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-amd64.tgz.provenance.json.minisig) | 211 B | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-arm64.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-arm64.tgz) | 83.6 MiB | `native/darwin/arm64` |
+| [aliyun-cli-macosx-3.6.3-arm64.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-arm64.tgz.cdx.json) | 9.0 KiB | `native/darwin/arm64` |
+| [aliyun-cli-macosx-3.6.3-arm64.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-arm64.tgz.cdx.json.minisig) | 204 B | `native/darwin/arm64` |
+| [aliyun-cli-macosx-3.6.3-arm64.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-arm64.tgz.minisig) | 195 B | `native/darwin/arm64` |
+| [aliyun-cli-macosx-3.6.3-arm64.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-arm64.tgz.provenance.json) | 605 B | `native/darwin/arm64` |
+| [aliyun-cli-macosx-3.6.3-arm64.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-arm64.tgz.provenance.json.minisig) | 211 B | `native/darwin/arm64` |
+| [aliyun-cli-macosx-3.6.3-universal.tgz](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-universal.tgz) | 168.6 MiB | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-universal.tgz.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-universal.tgz.cdx.json) | 9.0 KiB | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-universal.tgz.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-universal.tgz.cdx.json.minisig) | 208 B | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-universal.tgz.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-universal.tgz.minisig) | 199 B | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-universal.tgz.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-universal.tgz.provenance.json) | 613 B | `native/darwin/x64` |
+| [aliyun-cli-macosx-3.6.3-universal.tgz.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-macosx-3.6.3-universal.tgz.provenance.json.minisig) | 215 B | `native/darwin/x64` |
+| [aliyun-cli-windows-3.6.3-amd64.zip](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-windows-3.6.3-amd64.zip) | 84.5 MiB | `native/win/x64` |
+| [aliyun-cli-windows-3.6.3-amd64.zip.cdx.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-windows-3.6.3-amd64.zip.cdx.json) | 9.0 KiB | `native/win/x64` |
+| [aliyun-cli-windows-3.6.3-amd64.zip.cdx.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-windows-3.6.3-amd64.zip.cdx.json.minisig) | 205 B | `native/win/x64` |
+| [aliyun-cli-windows-3.6.3-amd64.zip.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-windows-3.6.3-amd64.zip.minisig) | 196 B | `native/win/x64` |
+| [aliyun-cli-windows-3.6.3-amd64.zip.provenance.json](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-windows-3.6.3-amd64.zip.provenance.json) | 607 B | `native/win/x64` |
+| [aliyun-cli-windows-3.6.3-amd64.zip.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-windows-3.6.3-amd64.zip.provenance.json.minisig) | 212 B | `native/win/x64` |
+| [SHASUMS256.txt](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/SHASUMS256.txt) | 690 B | `other` |
 
 ## Improve this data
 
@@ -133,4 +122,4 @@ Install metadata for aliyun-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:19:00Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:59:37Z._
