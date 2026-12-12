@@ -48,22 +48,22 @@ x install aliyun-cli
 
 ## 流行度
 
-- **Star**: 1,158 · **Fork**: 241 · **开放 issue**: 291 · **贡献者**: 58
+- **Star**: 1,161 · **Fork**: 242 · **开放 issue**: 291 · **贡献者**: 58
 
 ## 累计统计
 
-- **发布数**: 369 · **已合并 PR**: 630 · **开放 PR**: 16 · **已关闭 issue**: 259 · **开放 issue**: 32 · **提交数**: 1298
+- **发布数**: 369 · **已合并 PR**: 630 · **开放 PR**: 17 · **已关闭 issue**: 259 · **开放 issue**: 32 · **提交数**: 1298
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 5 | 8 | 0 | 1 | 0 | 10 |
-| last60d | 2026-10-12 | 7 | 32 | 2 | 1 | 1 | 42 |
-| 90d | 2026-09-12 | 8 | 49 | 3 | 1 | 2 | 47 |
-| last180d | 2026-06-14 | 21 | 109 | 5 | 6 | 6 | 96 |
-| 360d | 2025-12-16 | 56 | 153 | 5 | 14 | 10 | 176 |
-| last720d | 2024-12-21 | 100 | 212 | 12 | 28 | 20 | 324 |
+| 30d | 2026-11-12 | 5 | 8 | 1 | 1 | 0 | 10 |
+| last60d | 2026-10-13 | 7 | 31 | 3 | 1 | 1 | 42 |
+| 90d | 2026-09-13 | 8 | 49 | 4 | 1 | 2 | 47 |
+| last180d | 2026-06-15 | 21 | 109 | 6 | 6 | 5 | 96 |
+| 360d | 2025-12-17 | 56 | 153 | 6 | 14 | 10 | 176 |
+| last720d | 2024-12-22 | 100 | 212 | 13 | 28 | 20 | 322 |
 
 ## Release 资产
 
@@ -113,6 +113,17 @@ x install aliyun-cli
 | [aliyun-cli-windows-3.6.3-amd64.zip.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/aliyun-cli-windows-3.6.3-amd64.zip.provenance.json.minisig) | 212 B | `native/win/x64` |
 | [SHASUMS256.txt](https://github.com/aliyun/aliyun-cli/releases/download/v3.6.3/SHASUMS256.txt) | 690 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/aliyun-cli) 上共有 **20** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**16** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `3.5.3` | ⚠️ outdated |
+| Homebrew | `3.6.3` | ✅ latest |
+| Nix unstable | `3.5.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.5.4` | ⚠️ outdated |
+
 ## 改进这些数据
 
 aliyun-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `aliyun-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -122,4 +133,4 @@ aliyun-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T14:59:38Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T14:43:32Z._
