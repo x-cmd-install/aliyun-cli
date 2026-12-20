@@ -13,9 +13,9 @@
   srcname: aliyun-cli-bin
   binname: aliyun-cli-bin
   visiblename: aliyun-cli-bin
-  version: 3.6.3
-  origversion: 3.6.3-1
-  status: newest
+  version: 3.6.8
+  origversion: 3.6.8-1
+  status: outdated
   summary: A cross-platform command-line tool for managing Alibaba Cloud resources through OpenAPI.
   maintainers:
     - trevordf@aur
@@ -25,14 +25,14 @@
 - repo: chocolatey
   binname: aliyun-cli
   visiblename: Alibaba Cloud CLI (aliyun-cli)
-  version: 3.6.0
+  version: 3.6.3
   origversion: null
   status: outdated
   summary: The Alibaba Cloud CLI is a tool to manage and use Alibaba Cloud resources through a command line interface.
 - repo: chromebrew
   srcname: aliyun_cli
   visiblename: aliyun_cli
-  version: 3.6.0
+  version: 3.6.3
   origversion: null
   status: outdated
   summary: Alibaba Cloud CLI
@@ -41,7 +41,7 @@
 - repo: homebrew
   srcname: aliyun-cli
   visiblename: aliyun-cli
-  version: 3.6.3
+  version: 3.7.0
   origversion: null
   status: newest
   summary: Universal Command-Line Interface for Alibaba Cloud
@@ -199,8 +199,8 @@
     - aliyun-cli-debuginfo
     - aliyun-cli-debugsource
   visiblename: aliyun-cli
-  version: 3.5.4
-  origversion: 3.5.4-1.1
+  version: 3.6.1
+  origversion: 3.6.1-1.1
   status: outdated
   summary: Alibaba Cloud CLI
   licenses:
