@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.7.5` (2026-12-24)
-- **Last commit**: 2026-12-25
+- **Latest**: `v3.7.4` (2026-12-24)
+- **Last commit**: 2026-12-26
 - **Assets in release**: 43
 
 ## Popularity
 
-- **Stars**: 1,169 · **Forks**: 247 · **Open issues**: 291 · **Contributors**: 59
+- **Stars**: 1,170 · **Forks**: 248 · **Open issues**: 291 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 380 · **Merged PRs**: 632 · **Open PRs**: 18 · **Closed issues**: 259 · **Open issues**: 32 · **Commits**: 1310
+- **Releases**: 379 · **Merged PRs**: 632 · **Open PRs**: 18 · **Closed issues**: 259 · **Open issues**: 32 · **Commits**: 1311
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 15 | 7 | 2 | 1 | 0 | 18 |
-| last60d | 2026-10-26 | 17 | 20 | 2 | 1 | 1 | 35 |
-| 90d | 2026-09-26 | 18 | 40 | 5 | 1 | 2 | 57 |
-| last180d | 2026-06-28 | 29 | 105 | 6 | 6 | 5 | 100 |
-| 360d | 2025-12-30 | 65 | 153 | 7 | 14 | 10 | 184 |
-| last720d | 2025-01-04 | 100 | 210 | 14 | 28 | 20 | 322 |
+| 30d | 2026-11-27 | 14 | 7 | 2 | 1 | 0 | 19 |
+| last60d | 2026-10-28 | 16 | 15 | 2 | 1 | 1 | 36 |
+| 90d | 2026-09-28 | 17 | 39 | 4 | 1 | 2 | 58 |
+| last180d | 2026-06-30 | 28 | 104 | 6 | 6 | 5 | 101 |
+| 360d | 2026-01-01 | 64 | 153 | 7 | 14 | 10 | 185 |
+| last720d | 2025-01-06 | 100 | 209 | 14 | 28 | 20 | 323 |
 
 ## Release assets
 
@@ -113,6 +113,17 @@ Lowest-scoring checks:
 | [aliyun-cli-windows-3.7.4-amd64.zip.provenance.json.minisig](https://github.com/aliyun/aliyun-cli/releases/download/v3.7.4/aliyun-cli-windows-3.7.4-amd64.zip.provenance.json.minisig) | 212 B | `native/win/x64` |
 | [SHASUMS256.txt](https://github.com/aliyun/aliyun-cli/releases/download/v3.7.4/SHASUMS256.txt) | 690 B | `other` |
 
+## Distribution status
+
+Reported by **21** distros on [repology.org](https://repology.org/project/aliyun-cli). **3** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `3.5.3` | ⚠️ outdated |
+| Homebrew | `3.7.4` | ✅ latest |
+| Nix unstable | `3.5.2` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.6.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for aliyun-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `aliyun-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -122,4 +133,4 @@ Install metadata for aliyun-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:46:07Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:32:47Z._
