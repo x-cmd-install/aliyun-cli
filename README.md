@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.7.5` (2026-12-28)
-- **Last commit**: 2026-12-28
+- **Latest**: `v3.7.6` (2026-12-28)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 43
 
 ## Popularity
 
-- **Stars**: 1,171 · **Forks**: 248 · **Open issues**: 291 · **Contributors**: 59
+- **Stars**: 1,172 · **Forks**: 248 · **Open issues**: 291 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 380 · **Merged PRs**: 632 · **Open PRs**: 18 · **Closed issues**: 259 · **Open issues**: 32 · **Commits**: 1312
+- **Releases**: 381 · **Merged PRs**: 633 · **Open PRs**: 18 · **Closed issues**: 259 · **Open issues**: 32 · **Commits**: 1314
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 15 | 7 | 2 | 0 | 0 | 19 |
-| last60d | 2026-10-29 | 17 | 14 | 2 | 1 | 1 | 32 |
-| 90d | 2026-09-29 | 18 | 38 | 4 | 1 | 1 | 58 |
-| last180d | 2026-07-01 | 29 | 103 | 6 | 6 | 5 | 97 |
-| 360d | 2026-01-02 | 65 | 153 | 7 | 14 | 10 | 184 |
-| last720d | 2025-01-07 | 100 | 209 | 14 | 28 | 20 | 324 |
+| 30d | 2026-11-29 | 16 | 8 | 2 | 0 | 0 | 21 |
+| last60d | 2026-10-30 | 18 | 14 | 2 | 1 | 1 | 34 |
+| 90d | 2026-09-30 | 19 | 38 | 4 | 1 | 1 | 60 |
+| last180d | 2026-07-02 | 29 | 104 | 6 | 6 | 5 | 99 |
+| 360d | 2026-01-03 | 66 | 154 | 7 | 14 | 10 | 186 |
+| last720d | 2025-01-08 | 100 | 209 | 14 | 28 | 20 | 324 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for aliyun-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:00:54Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:05:43Z._
