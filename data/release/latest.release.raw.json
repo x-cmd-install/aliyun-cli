@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 183638252,
       "digest": "sha256:2b754e36c1c06f9a861597844dc8177c974f23c195c9c7362ca2240beed0c990",
-      "download_count": 1,
+      "download_count": 4,
       "created_at": "2026-12-31T04:48:57Z",
       "updated_at": "2026-12-31T04:49:16Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-3.7.8.pkg"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 91273690,
       "digest": "sha256:3ca24cc0290d9d2acd013764e8419177cdb7ae0ad979b00365fc2c51df447d0e",
-      "download_count": 9,
+      "download_count": 240,
       "created_at": "2026-12-31T05:13:44Z",
       "updated_at": "2026-12-31T05:13:49Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-amd64.tgz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 203,
       "digest": "sha256:aa0618864fafe38dc6057ab61a155a193a24eb0f637d28c8e08cb3840f42e464",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:13:54Z",
       "updated_at": "2026-12-31T05:13:54Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-amd64.tgz.cdx.json.minisig"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 194,
       "digest": "sha256:fed08175a14b42170f8622c1719bdd82441f229d6cbf7ad2acf8a5053be5edbc",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:13:50Z",
       "updated_at": "2026-12-31T05:13:51Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-amd64.tgz.minisig"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 603,
       "digest": "sha256:13828086ea4e36eb619541eb70e399757f9790a81128ce87c561587eda558a35",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:13:56Z",
       "updated_at": "2026-12-31T05:13:56Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-amd64.tgz.provenance.json"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 210,
       "digest": "sha256:7e9140a451e9d0acb5d6ea82c6bdaf2e30049e623481ee7b6aec19dbfabd7c58",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:13:57Z",
       "updated_at": "2026-12-31T05:13:58Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-amd64.tgz.provenance.json.minisig"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 89767080,
       "digest": "sha256:65ecc1ce7e3232b406e589dd4fe943de336fb78a83a77e9749707976544e72e6",
-      "download_count": 3,
+      "download_count": 22,
       "created_at": "2026-12-31T05:14:24Z",
       "updated_at": "2026-12-31T05:14:27Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-arm64.tgz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 203,
       "digest": "sha256:5a4d6136ba9f078822910e7787db41a1468f0286554dcaa7b4f4a9005ddff70f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:14:32Z",
       "updated_at": "2026-12-31T05:14:33Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-arm64.tgz.cdx.json.minisig"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 194,
       "digest": "sha256:35734eaef5c0b38cb6f08083da4a98841bcc1f6759650cd084cc65e5a3f74583",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:14:29Z",
       "updated_at": "2026-12-31T05:14:29Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-arm64.tgz.minisig"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 603,
       "digest": "sha256:1993facef1efe3b41eb7588b11c1d747507f5131ccdecb6e5018f166fcdca5f9",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:14:34Z",
       "updated_at": "2026-12-31T05:14:34Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-arm64.tgz.provenance.json"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 210,
       "digest": "sha256:17c84c258ae316706509e67730e58d5606d9f3609159b037de22069f2cbb3627",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:14:36Z",
       "updated_at": "2026-12-31T05:14:36Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-linux-3.7.8-arm64.tgz.provenance.json.minisig"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 92829716,
       "digest": "sha256:08478df7dbe8a16a865c59b0921852770791173eb2fddc70df955c6ce7738371",
-      "download_count": 1,
+      "download_count": 9,
       "created_at": "2026-12-31T04:46:20Z",
       "updated_at": "2026-12-31T04:46:25Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-amd64.tgz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 204,
       "digest": "sha256:f65464c8eaffc06776c5e0b1b8d17acff1e22113e88cb9dd46a329375c42fc5d",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:46:30Z",
       "updated_at": "2026-12-31T04:46:30Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-amd64.tgz.cdx.json.minisig"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 195,
       "digest": "sha256:d4933a9398c59f8cdc34ccaabd9fe47b98f366a712d4416f9c98b2c623e09bdc",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:46:27Z",
       "updated_at": "2026-12-31T04:46:27Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-amd64.tgz.minisig"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 605,
       "digest": "sha256:c3ac7b91555e3e06f0f3a110f8272f5fb4f2a4cdc2ae120ba3f7c34d92f1421c",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:46:31Z",
       "updated_at": "2026-12-31T04:46:32Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-amd64.tgz.provenance.json"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 211,
       "digest": "sha256:91f3129a24afb8ed20115ca5f5622ce36d8056e57b55d178cd53c2a57021ba25",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:46:33Z",
       "updated_at": "2026-12-31T04:46:33Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-amd64.tgz.provenance.json.minisig"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 90783889,
       "digest": "sha256:a71e50648576e952b01889334f5bd98dccb696b5f9ada44e066ccce309ea65c3",
-      "download_count": 2,
+      "download_count": 84,
       "created_at": "2026-12-31T04:47:04Z",
       "updated_at": "2026-12-31T04:47:08Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-arm64.tgz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 204,
       "digest": "sha256:194cad1f4253812732f2f72b2c1e438bcfc6f2ee02dfaa98a607dd3ef433965f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:47:13Z",
       "updated_at": "2026-12-31T04:47:13Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-arm64.tgz.cdx.json.minisig"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 195,
       "digest": "sha256:842531a7f017651a24285cab86e81ad458c39e9ab962c03f79e69af615d74409",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:47:09Z",
       "updated_at": "2026-12-31T04:47:09Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-arm64.tgz.minisig"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 211,
       "digest": "sha256:6f981f7619ddb38e0bb005839fe6066a7a921b84d41f496edd075b40af1ba2da",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:47:15Z",
       "updated_at": "2026-12-31T04:47:16Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-arm64.tgz.provenance.json.minisig"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 183611314,
       "digest": "sha256:bec91fed2c0d08f6fdac7086f7b0620ce40b87676cfdca687a5acbc7d8f466fe",
-      "download_count": 1,
+      "download_count": 6,
       "created_at": "2026-12-31T04:47:31Z",
       "updated_at": "2026-12-31T04:47:39Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-universal.tgz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 208,
       "digest": "sha256:cf0b50cc47fdf2514202db68bbc41455bd3a443c781489105af75ddefb6ce8e4",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:47:43Z",
       "updated_at": "2026-12-31T04:47:43Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-universal.tgz.cdx.json.minisig"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 199,
       "digest": "sha256:14c5d89c2acdfdf222ee2fff2c813eff11096fd147f6e5e07aa9ce28a088c73e",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:47:40Z",
       "updated_at": "2026-12-31T04:47:40Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-universal.tgz.minisig"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 613,
       "digest": "sha256:62e4a600c70aaa680d0bf895d0134c23af41b82575042dd003afa58dacdf710a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:47:45Z",
       "updated_at": "2026-12-31T04:47:45Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-universal.tgz.provenance.json"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 215,
       "digest": "sha256:bec3dda0cc404e952d9c9a7abe2099aae014af2518502e934529961203eb6f06",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T04:47:46Z",
       "updated_at": "2026-12-31T04:47:46Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-macosx-3.7.8-universal.tgz.provenance.json.minisig"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 92661495,
       "digest": "sha256:48834b475f5277903d764f0bd00107d4801fb98982bc86d8b6c52c45b2658cb8",
-      "download_count": 2,
+      "download_count": 237,
       "created_at": "2026-12-31T05:12:03Z",
       "updated_at": "2026-12-31T05:12:07Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-windows-3.7.8-amd64.zip"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 205,
       "digest": "sha256:bd85dad3b05ecca49e4b19e83db9a61435774053b0f5da9cdda8424ddfdaf0a7",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:12:11Z",
       "updated_at": "2026-12-31T05:12:11Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-windows-3.7.8-amd64.zip.cdx.json.minisig"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 196,
       "digest": "sha256:37466949ca6f9d7e877d27e0dc8604dd5e907f54f7dc3138a9fe884529e734cf",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:12:08Z",
       "updated_at": "2026-12-31T05:12:08Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-windows-3.7.8-amd64.zip.minisig"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 607,
       "digest": "sha256:baa8e1d7c939e1280be66ab7d980105506f7b320282c42db46c465a44a7c5e10",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:12:13Z",
       "updated_at": "2026-12-31T05:12:13Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-windows-3.7.8-amd64.zip.provenance.json"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 212,
       "digest": "sha256:bb9d017110763cb4bd75b4e294b977018f65fcb86274669d58eb2a71b77c9c7a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T05:12:14Z",
       "updated_at": "2026-12-31T05:12:15Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/aliyun-cli-windows-3.7.8-amd64.zip.provenance.json.minisig"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 690,
       "digest": "sha256:d6aa3c6fadb296d54f1183d45b2372875151d983867d1307a5ded6d73bc2dd87",
-      "download_count": 1,
+      "download_count": 73,
       "created_at": "2026-12-31T05:21:43Z",
       "updated_at": "2026-12-31T05:21:43Z",
       "browser_download_url": "https://github.com/aliyun/aliyun-cli/releases/download/v3.7.8/SHASUMS256.txt"
