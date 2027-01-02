@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 18 | 8 | 2 | 0 | 0 | 23 |
-| last60d | 2026-11-02 | 20 | 13 | 2 | 1 | 1 | 36 |
-| 90d | 2026-10-03 | 21 | 38 | 4 | 1 | 1 | 62 |
-| last180d | 2026-07-05 | 30 | 104 | 5 | 6 | 5 | 101 |
-| 360d | 2026-01-06 | 67 | 154 | 7 | 14 | 10 | 188 |
-| last720d | 2025-01-11 | 100 | 208 | 14 | 28 | 20 | 322 |
+| 30d | 2026-12-03 | 18 | 7 | 2 | 0 | 0 | 23 |
+| last60d | 2026-11-03 | 20 | 13 | 2 | 1 | 1 | 36 |
+| 90d | 2026-10-04 | 21 | 38 | 4 | 1 | 1 | 62 |
+| last180d | 2026-07-06 | 30 | 104 | 5 | 6 | 5 | 101 |
+| 360d | 2026-01-07 | 67 | 154 | 7 | 14 | 10 | 188 |
+| last720d | 2025-01-12 | 100 | 208 | 14 | 28 | 20 | 322 |
 
 ## Release assets
 
@@ -122,4 +122,4 @@ Install metadata for aliyun-cli lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:35:30Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:54:13Z._
